@@ -1,4 +1,4 @@
-# 📰 Fake News Detector
+# Fake News Detector
 
 A machine learning-based web tool that detects whether a given news article is real or fake. This project uses natural language processing (NLP) to train a classification model on a labeled dataset of news articles. The goal is to help users quickly assess the credibility of text-based information, especially in an age of misinformation.
 
@@ -24,7 +24,7 @@ A machine learning-based web tool that detects whether a given news article is r
 
 The model is saved using `joblib` as `text_clf.pkl`.
 
-## 💻 How to Run
+##  How to Run
 
 1. **Clone the repo**  
 ```bash
